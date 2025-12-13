@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1552","has title","chromium","2025-12-09","passed","2025-12-09","","example.spec.ts","",""
+"","1066","has title","webkit","2025-12-09","passed","2025-12-09","","example.spec.ts","",""
+"","1482","get started link","webkit","2025-12-09","passed","2025-12-09","","example.spec.ts","",""
+"","2064","has title","firefox","2025-12-09","passed","2025-12-09","","example.spec.ts","",""
+"","1897","get started link","firefox","2025-12-09","passed","2025-12-09","","example.spec.ts","",""
+"","1882","get started link","chromium","2025-12-09","passed","2025-12-09","","example.spec.ts","",""
